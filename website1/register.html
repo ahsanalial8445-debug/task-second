@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+     @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+         font-family: "Poppins", sans-serif;
+    }
+       .main{
+        
+          width: 100%;
+            min-height: 100vh;
+   background: linear-gradient(
+        135deg,
+        #4b145f 0%,
+        #252d5e 35%,
+        #1d4f6a 70%,
+        #1f7a82 100%
+    );
+
+    }
+    form{
+      
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%,-50%);
+        padding: 10px;
+        background-color: black;
+        border-radius: 10px;
+        box-shadow: 0 0 20px gray;
+
+    }
+    .inputgroup{
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        margin: 10px;
+        color: white;
+    }
+    input{
+        padding: 10px;
+        outline: none;
+        border: 0px;
+        margin: 10px;
+    }
+    .dob input{
+        width: 95%;
+    }
+    h3{
+        color: white;
+        text-align: center;
+        margin-bottom: 10px;
+    }
+    .btn{
+        text-align: center;
+    }
+    .btn button{
+padding: 8px 16px;
+background-color: white;
+color: black;
+transition: 0.3 ease-in-out;
+border: 0px;
+
+    }
+    .btn button:hover{
+        color: white;
+        background-color: #1d4f6a;
+    }
+    .nav{
+        display: flex;
+        justify-content: space-between;
+        padding: 10px 12px;
+
+    }
+    nav ul {
+        display: flex;
+        list-style: none;
+        gap: 10px;
+        color: white;
+
+        }
+        footer{
+padding: 12px;
+color: gray;
+background-color: black;
+text-align: center;
+justify-content: center;
+align-items: center;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="main">
+        
+            <nav class="nav">
+                <h3>CodingNepal</h3>
+                <ul>
+                    <li>Sign up</li>
+                    <li>Sign in</li>
+                </ul>
+            </nav>
+        
+      <form>
+        <h3>Register form</h3>
+      <div>
+          <input type="text" placeholder="Enter your first name">
+        <input type="text" placeholder="Enter your last name">
+      </div>
+       <div class="dob">
+         <input type="email" placeholder="Enter your email">
+
+         <input type="date" placeholder="Enter your date of birth">
+       </div>
+     <div>
+            <input type="password" placeholder="Enter your password">
+        <input type="password" placeholder="Confirm password ">
+     </div>
+     <div class="inputgroup">
+           <input type="checkbox" name="" id="">
+        <p>Agree to term and conditions</p>
+     </div>
+
+    <div class="btn">
+        <button>Register</button>
+    </div>
+      </form>
+        
+    </div>
+    <footer>
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Tenetur, obcaecati?
+    </footer>
+</body>
+</html>
